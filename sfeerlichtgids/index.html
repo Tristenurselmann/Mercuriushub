@@ -32,6 +32,15 @@ a{color:#323232}a:hover{color:#575756}
 .style:hover img{transform:scale(1.04)}
 .style .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;color:#FFFFFF;background:linear-gradient(0deg,rgba(25,22,19,0.85) 0%,rgba(25,22,19,0) 100%)}
 @media (max-width:860px){.styles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.style{aspect-ratio:4/5}.style.big{aspect-ratio:16/10}.style:not(.big) .cap span:last-child{display:none}.style .cap{padding:32px 12px 12px}}
+.kh{display:flex;flex-wrap:wrap;gap:32px;border:1px solid #C2C2C2;border-radius:20px;padding:32px;margin-bottom:32px;background:#FFFFFF}
+.kh-left{flex:3 1 460px;min-width:0}.kh-result{flex:2 1 320px;min-width:0;border-radius:16px;overflow:hidden;background:#FBF5F0;align-self:stretch;display:flex;flex-direction:column}
+.kh-q{border:0;padding:0;margin:0 0 18px}.kh-q legend{font-weight:600;font-size:17px;margin-bottom:10px;padding:0;display:flex;align-items:center;gap:10px}
+.kh-n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#323232;color:#FFFFFF;font-size:13px;align-items:center;justify-content:center}
+.kh-opts{display:flex;flex-wrap:wrap;gap:8px}
+.kh-opt{font:inherit;font-size:15px;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid #575756;background:#FFFFFF;color:#323232;cursor:pointer}
+.kh-opt:hover{border-color:#CC7D4E}.kh-opt[aria-pressed="true"]{background:#323232;color:#FFFFFF;border-color:#323232}
+.kh-empty{margin:auto;padding:32px;text-align:center;color:#575756;font-size:15px}
+.kh-img{aspect-ratio:16/9;background:rgba(204,125,78,0.12)}.kh-img img{width:100%;height:100%;object-fit:cover;display:block}
 details summary{cursor:pointer;font-weight:600;font-size:18px;padding:18px 0}
 input[type=number]{font:inherit;height:48px;border:1px solid #575756;border-radius:8px;padding:0 14px;font-size:18px;background:#FFFFFF;color:#323232;max-width:240px}
 h2{font-size:34px;margin:0 0 8px}
@@ -157,7 +166,56 @@ h2{font-size:34px;margin:0 0 8px}
 
 <section id="stijlen" style="padding-bottom:72px">
 <h2>Kies je sfeer</h2>
-<p style="margin:0 0 20px;font-size:17px;line-height:1.5;color:#575756">Niet welke lamp, maar welk gevoel. Herken je stijl en bekijk de lampen die erbij passen.</p>
+<p style="margin:0 0 20px;font-size:17px;line-height:1.5;color:#575756">Niet welke lamp, maar welk gevoel. Doe de keuzehulp of kies direct een stijl.</p>
+<div id="keuzehulp" class="kh">
+<div class="kh-left">
+<p style="margin:0 0 6px;font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#B4612E">Stijlkeuzehulp</p>
+<h3 style="margin:0 0 6px;font-size:26px">Welke stijl past bij jou?</h3>
+<p style="margin:0 0 20px;font-size:15px;color:#575756">Drie vragen, en je weet welke lamp bij je interieur hoort.</p>
+<fieldset class="kh-q"><legend><span class="kh-n">1</span>Welke tafel heb je?</legend><div class="kh-opts"><button type="button" class="kh-opt" data-q="0" data-o="0" aria-pressed="false">Licht hout</button><button type="button" class="kh-opt" data-q="0" data-o="1" aria-pressed="false">Donker hout</button><button type="button" class="kh-opt" data-q="0" data-o="2" aria-pressed="false">Rustiek of boerentafel</button><button type="button" class="kh-opt" data-q="0" data-o="3" aria-pressed="false">Wit of lichte kleur</button></div></fieldset>
+<fieldset class="kh-q"><legend><span class="kh-n">2</span>Welke sfeer zoek je?</legend><div class="kh-opts"><button type="button" class="kh-opt" data-q="1" data-o="0" aria-pressed="false">Rust en natuur</button><button type="button" class="kh-opt" data-q="1" data-o="1" aria-pressed="false">Gezellig en warm</button><button type="button" class="kh-opt" data-q="1" data-o="2" aria-pressed="false">Stoer en robuust</button><button type="button" class="kh-opt" data-q="1" data-o="3" aria-pressed="false">Chique en sfeervol</button><button type="button" class="kh-opt" data-q="1" data-o="4" aria-pressed="false">Strak en modern</button><button type="button" class="kh-opt" data-q="1" data-o="5" aria-pressed="false">Licht en luchtig</button></div></fieldset>
+<fieldset class="kh-q"><legend><span class="kh-n">3</span>Welk materiaal spreekt je aan?</legend><div class="kh-opts"><button type="button" class="kh-opt" data-q="2" data-o="0" aria-pressed="false">Rotan of papier</button><button type="button" class="kh-opt" data-q="2" data-o="1" aria-pressed="false">Hout</button><button type="button" class="kh-opt" data-q="2" data-o="2" aria-pressed="false">Metaal</button><button type="button" class="kh-opt" data-q="2" data-o="3" aria-pressed="false">Glas</button></div></fieldset>
+</div>
+<div class="kh-result" aria-live="polite">
+<div id="kh-empty" class="kh-empty">Beantwoord de drie vragen om je stijl te zien.</div>
+<div id="kh-out" hidden>
+<div class="kh-img"><img id="kh-img" src="" alt=""></div>
+<div style="padding:20px 22px 22px">
+<p style="margin:0;font-size:13px;color:#575756">Jouw stijl</p>
+<p id="kh-name" style="margin:2px 0 8px;font-size:28px;font-weight:700"></p>
+<p id="kh-why" style="margin:0 0 14px;font-size:15px;line-height:1.55"></p>
+<p style="margin:0 0 16px;font-size:14px">Onze topkeuze: <a id="kh-prod" rel="sponsored nofollow" href="#"></a> <span id="kh-price" style="font-weight:600"></span></p>
+<a id="kh-link" href="#" style="display:inline-block;background:#CC7D4E;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:18px;padding:12px 20px;border-radius:10px">Bekijk de stijlgids</a>
+<button type="button" id="kh-reset" style="margin-left:12px;background:none;border:0;text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;color:#323232">Opnieuw</button>
+</div></div>
+</div>
+</div>
+<script>
+(function(){
+var D={"japandi": {"name": "Japandi", "slug": "japandi-hanglamp-eettafel", "img": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140413_63e53481-19d6-49a6-b149-41a7b6059cc5.png", "why": "Je zoekt rust en natuurlijke materialen. Een ronde lamp van rotan of papier, laag en warm gedimd, maakt je tafel tot een kalme plek.", "pname": "Lighto Eclipse, rotan naturel Ø63 cm", "price": "69,95", "purl": "https://www.meerdanlicht.nl/hanglamp-rotan-naturel-63cm-eclipse"}, "landelijk": {"name": "Landelijk", "slug": "landelijke-hanglamp-eettafel", "img": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140412_f63538e9-8dd4-4735-bec9-9f541b55cc57.png", "why": "Je houdt van gezelligheid en een tafel waar je lang blijft zitten. Rotan en hout met meerdere lichtpunten passen daar perfect bij.", "pname": "Brilliant Woodball, rotan 3-lichts", "price": "187,45", "purl": "https://www.meerdanlicht.nl/brilliant-woodball-hanglamp-3-lichts-e27-rotan"}, "industrieel": {"name": "Industrieel", "slug": "industriele-hanglamp-eettafel", "img": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140412_d3e3c42e-e588-4d02-9e49-497be9239c1d.png", "why": "Je houdt van stoer en robuust. Metalen kappen en amber glas geven karakter boven een tafel van hout en staal.", "pname": "Nordlux Porter, verzinkt Ø40 cm", "price": "89,95", "purl": "https://www.meerdanlicht.nl/nordlux-porter-hanglamp-o40cm-e27-verzinkt"}, "rookglas": {"name": "Rookglas", "slug": "rookglas-hanglamp-eettafel", "img": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140409_21d3f421-b20e-40ab-bea0-46cdee98c6b1.png", "why": "Je zoekt sfeer met een chique randje. Rookglas dempt het licht en geeft een art-deco-gevoel boven donker hout.", "pname": "Lighto Nala, zwart met rookglas 6-lichts", "price": "49,95", "purl": "https://www.meerdanlicht.nl/design-hanglamp-zwart-met-smoke-glas-6-lichts-nala"}, "modern zwart": {"name": "Modern zwart", "slug": "zwarte-hanglamp-eettafel", "img": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140410_ced7b751-ca94-480a-9445-d760ab897fc1.png", "why": "Je houdt van strak en contrast. Een zwarte lamp met heldere lijnen springt eruit boven een lichte tafel.", "pname": "Brilliant Avia, zwart 3-lichts", "price": "144,85", "purl": "https://www.meerdanlicht.nl/brilliant-hanglamp-avia-zwart-99561-76"}, "glas": {"name": "Glas", "slug": "glazen-hanglamp-eettafel", "img": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140406_44ab75dd-582a-431e-bb51-f1778a2b46e1.png", "why": "Je wilt het licht en luchtig houden. Glazen bollen vallen bijna weg in de ruimte en verspreiden zacht licht.", "pname": "Nordlux Alton, opaal Ø35 cm", "price": "105,00", "purl": "https://www.meerdanlicht.nl/nordlux-hanglamp-alton-zwart-48973001"}, "hout": {"name": "Hout", "slug": "houten-hanglamp-eettafel", "img": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140413_26844d80-0aa5-45bc-b40f-7f6a0c8d6633.png", "why": "Je zoekt warmte en natuur. Een houten lamp sluit mooi aan op een massief houten tafel.", "pname": "Brilliant Trabo, hout 4-lichts", "price": "136,35", "purl": "https://www.meerdanlicht.nl/brilliant-hanglamp-trabo-hout-99432-35"}}, Q=[[{"japandi": 2, "hout": 1, "glas": 1, "modern zwart": 1}, {"rookglas": 2, "industrieel": 1, "hout": 1}, {"landelijk": 2, "industrieel": 1, "hout": 1}, {"modern zwart": 2, "glas": 2}], [{"japandi": 3}, {"landelijk": 2, "hout": 2}, {"industrieel": 3}, {"rookglas": 3}, {"modern zwart": 3}, {"glas": 3}], [{"japandi": 2, "landelijk": 2}, {"hout": 3}, {"industrieel": 2, "modern zwart": 1}, {"glas": 2, "rookglas": 2}]], order=["japandi", "landelijk", "industrieel", "rookglas", "modern zwart", "glas", "hout"], ans=[null,null,null];
+var opts=document.querySelectorAll('.kh-opt');
+function show(){
+  if(ans.indexOf(null)>-1){document.getElementById('kh-out').hidden=true;document.getElementById('kh-empty').hidden=false;return;}
+  var sc={};order.forEach(function(k){sc[k]=0;});
+  ans.forEach(function(o,qi){var w=Q[qi][o];for(var k in w){sc[k]+=w[k];}});
+  var best=order[0];order.forEach(function(k){if(sc[k]>sc[best])best=k;});
+  var d=D[best];
+  document.getElementById('kh-img').src=d.img;document.getElementById('kh-img').alt='Sfeerbeeld '+d.name;
+  document.getElementById('kh-name').textContent=d.name;document.getElementById('kh-why').textContent=d.why;
+  var pr=document.getElementById('kh-prod');pr.textContent=d.pname;pr.href=d.purl;
+  document.getElementById('kh-price').textContent='€'+d.price;
+  document.getElementById('kh-link').href='/'+d.slug;
+  document.getElementById('kh-empty').hidden=true;document.getElementById('kh-out').hidden=false;
+}
+opts.forEach(function(b){b.addEventListener('click',function(){
+  var q=+b.dataset.q;ans[q]=+b.dataset.o;
+  document.querySelectorAll('.kh-opt[data-q="'+q+'"]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  show();
+});});
+document.getElementById('kh-reset').addEventListener('click',function(){ans=[null,null,null];opts.forEach(function(x){x.setAttribute('aria-pressed','false');});show();});
+})();
+</script>
+
 <div class="styles">
 <a class="style big" href="/japandi-hanglamp-eettafel"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140413_63e53481-19d6-49a6-b149-41a7b6059cc5.png" alt="Sfeerbeeld japandi" loading="lazy"><span style="position:absolute;top:12px;left:12px;background:#FFFFFF;color:#323232;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px">Meest gezocht</span><span class="cap"><span style="display:block;font-size:34px;font-weight:700">Japandi</span><span style="display:block;font-size:14px;opacity:0.9;margin-top:2px">rotan · licht hout · rust</span><span style="display:block;font-size:13px;font-weight:600;text-decoration:underline;margin-top:6px">Bekijk stijl →</span></span></a>
 <a class="style" href="/landelijke-hanglamp-eettafel"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140412_f63538e9-8dd4-4735-bec9-9f541b55cc57.png" alt="Sfeerbeeld landelijk" loading="lazy"><span class="cap"><span style="display:block;font-size:24px;font-weight:700">Landelijk</span><span style="display:block;font-size:14px;opacity:0.9;margin-top:2px">rotan · hout · lange tafel</span><span style="display:block;font-size:13px;font-weight:600;text-decoration:underline;margin-top:6px">Bekijk stijl →</span></span></a>
