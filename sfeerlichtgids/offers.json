@@ -1,5 +1,5 @@
 {
- "_uitleg": "Vul per winkel de affiliate-deeplink (url) en prijs in zodra het programma is goedgekeurd. Lege url = winkel wordt niet getoond. Prijs als tekst, bv. 49,95.",
+ "_uitleg": "Vul per winkel de affiliate-deeplink (url) en prijs in zodra het programma is goedgekeurd. Lege url = winkel wordt niet getoond. Prijs als tekst, bv. 49,95. bol.com staat nu als gewone zoeklink; na goedkeuring vervangen door een deeplink met jullie site-ID.",
  "products": {
   "nordlux-hanglamp-alton-zwart-48973001": {
    "name": "Nordlux Alton, opaal Ø35 cm",
@@ -22,8 +22,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Nordlux+Alton",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -59,8 +60,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Design+For+The+People+Raito",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -85,8 +87,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Design+For+The+People+Strap",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -111,8 +114,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Trabo",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -137,8 +141,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Woodhill",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -163,8 +168,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Pirae",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -189,8 +195,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Plow",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -259,8 +266,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Woodball",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -285,8 +293,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Avia",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -311,8 +320,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Nordlux+Porter",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -337,8 +347,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Matrix",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -363,8 +374,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Steinhauer+Bikkel",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -389,8 +401,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Nordlux+Hollywood",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -448,8 +461,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Nordlux+Asti",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -474,8 +488,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Brilliant+Waterlilly",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -500,8 +515,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Nordlux+Orbiform",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -526,8 +542,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Steinhauer+Reflexion",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   },
@@ -574,8 +591,9 @@
     },
     {
      "shop": "bol.com",
-     "url": "",
-     "price": ""
+     "url": "https://www.bol.com/nl/nl/s/?searchtext=Nordlux+Matis",
+     "price": "",
+     "note": "zoeklink; vervang door affiliate-deeplink na goedkeuring"
     }
    ]
   }
