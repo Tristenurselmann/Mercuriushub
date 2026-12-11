@@ -1,0 +1,583 @@
+{
+ "_uitleg": "Vul per winkel de affiliate-deeplink (url) en prijs in zodra het programma is goedgekeurd. Lege url = winkel wordt niet getoond. Prijs als tekst, bv. 49,95.",
+ "products": {
+  "nordlux-hanglamp-alton-zwart-48973001": {
+   "name": "Nordlux Alton, opaal Ø35 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/nordlux-hanglamp-alton-zwart-48973001",
+     "price": "105,00"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "hanglamp-cafe-zwart-met-opaal-glas-20cm-evie": {
+   "name": "Lighto Evie, opaal glas Ø20 cm",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/hanglamp-cafe-zwart-met-opaal-glas-20cm-evie",
+     "price": "33,95"
+    }
+   ]
+  },
+  "nordlux-hanglamp-raito-wit-48023001": {
+   "name": "Design For The People Raito, opaal Ø30 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/nordlux-hanglamp-raito-wit-48023001",
+     "price": "149,95"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "nordlux-hanglamp-strap-wit-84313001": {
+   "name": "Design For The People Strap, opaal Ø27 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/nordlux-hanglamp-strap-wit-84313001",
+     "price": "199,95"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "brilliant-hanglamp-trabo-hout-99432-35": {
+   "name": "Brilliant Trabo, hout 4-lichts",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-hanglamp-trabo-hout-99432-35",
+     "price": "136,35"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "brilliant-hanglamp-woodhill-hout-93725-76": {
+   "name": "Brilliant Woodhill, hout 5-lichts",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-hanglamp-woodhill-hout-93725-76",
+     "price": "98,00"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "brilliant-hanglamp-pirae-zwart-99248-76": {
+   "name": "Brilliant Pirae, hout Ø57,5 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-hanglamp-pirae-zwart-99248-76",
+     "price": "103,10"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "brilliant-hanglamp-plow-hout-82175-46": {
+   "name": "Brilliant Plow, hout 5-lichts",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-hanglamp-plow-hout-82175-46",
+     "price": "238,95"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "design-hanglamp-zwart-met-smoke-glas-6-lichts-nala": {
+   "name": "Lighto Nala, zwart met rookglas 6-lichts",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/design-hanglamp-zwart-met-smoke-glas-6-lichts-nala",
+     "price": "49,95"
+    }
+   ]
+  },
+  "hanglamp-zwart-met-smoke-glas-4-lichts-elin": {
+   "name": "Lighto Elin, zwart met rookglas 4-lichts",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/hanglamp-zwart-met-smoke-glas-4-lichts-elin",
+     "price": "99,95"
+    }
+   ]
+  },
+  "hanglamp-rotan-naturel-63cm-eclipse": {
+   "name": "Lighto Eclipse, rotan naturel Ø63 cm",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/hanglamp-rotan-naturel-63cm-eclipse",
+     "price": "69,95"
+    }
+   ]
+  },
+  "hanglamp-rotan-vana-60cm": {
+   "name": "Lighto Vana, rotan Ø60 cm",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/hanglamp-rotan-vana-60cm",
+     "price": "29,95"
+    }
+   ]
+  },
+  "brilliant-woodball-hanglamp-3-lichts-e27-rotan": {
+   "name": "Brilliant Woodball, rotan 3-lichts",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-woodball-hanglamp-3-lichts-e27-rotan",
+     "price": "187,45"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "brilliant-hanglamp-avia-zwart-99561-76": {
+   "name": "Brilliant Avia, zwart 3-lichts",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-hanglamp-avia-zwart-99561-76",
+     "price": "144,85"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "nordlux-porter-hanglamp-o40cm-e27-verzinkt": {
+   "name": "Nordlux Porter, verzinkt Ø40 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/nordlux-porter-hanglamp-o40cm-e27-verzinkt",
+     "price": "89,95"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "brilliant-hanglamp-matrix-zwart-93411-76": {
+   "name": "Brilliant Matrix, zwart Ø47 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-hanglamp-matrix-zwart-93411-76",
+     "price": "204,50"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "steinhauer-hanglamp-bikkel-zwart-7834zw": {
+   "name": "Steinhauer Bikkel, zwart Ø52 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/steinhauer-hanglamp-bikkel-zwart-7834zw",
+     "price": "179,95"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "nordlux-hanglamp-hollywood-amber-46483027": {
+   "name": "Nordlux Hollywood, amber glas",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/nordlux-hanglamp-hollywood-amber-46483027",
+     "price": "31,05"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "hanglamp-rotan-naturel-36cm-rattan": {
+   "name": "Lighto Rattan, rotan naturel Ø36 cm",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/hanglamp-rotan-naturel-36cm-rattan",
+     "price": "24,95"
+    }
+   ]
+  },
+  "hanglamp-stof-palma-35cm": {
+   "name": "Lighto Palma, stof Ø35 cm",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/hanglamp-stof-palma-35cm",
+     "price": "24,95"
+    }
+   ]
+  },
+  "hanglamp-rotan-wicker-40cm": {
+   "name": "Lighto Wicker, rotan Ø40 cm",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/hanglamp-rotan-wicker-40cm",
+     "price": "49,95"
+    }
+   ]
+  },
+  "nordlux-asti-hanglamp-o50cm-e27-hout": {
+   "name": "Nordlux Asti, hout Ø50 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/nordlux-asti-hanglamp-o50cm-e27-hout",
+     "price": "94,05"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "brilliant-waterlilly-hanglamp-o35cm-e27-rotan": {
+   "name": "Brilliant Waterlilly, rotan Ø35 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/brilliant-waterlilly-hanglamp-o35cm-e27-rotan",
+     "price": "93,75"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "nordlux-hanglamp-orbiform-gerookt-2010673047": {
+   "name": "Nordlux Orbiform, gerookt glas",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/nordlux-hanglamp-orbiform-gerookt-2010673047",
+     "price": "53,05"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "steinhauer-hanglamp-reflexion-5-lichts-e27-gerookt": {
+   "name": "Steinhauer Reflexion, gerookt 5-lichts",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/steinhauer-hanglamp-reflexion-5-lichts-e27-gerookt",
+     "price": "299,95"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  },
+  "moderne-hanglamp-zwart-3-lichts-senna": {
+   "name": "Lighto Senna, zwart 3-lichts",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/moderne-hanglamp-zwart-3-lichts-senna",
+     "price": "19,95"
+    }
+   ]
+  },
+  "design-hanglamp-zwart-39cm-julia": {
+   "name": "Lighto Julia, zwart Ø39 cm",
+   "exclusive": true,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/design-hanglamp-zwart-39cm-julia",
+     "price": "34,95"
+    }
+   ]
+  },
+  "matis-pendant-e27-black": {
+   "name": "Nordlux Matis, zwart Ø12,5 cm",
+   "exclusive": false,
+   "offers": [
+    {
+     "shop": "Meerdanlicht",
+     "url": "https://www.meerdanlicht.nl/matis-pendant-e27-black",
+     "price": "34,95"
+    },
+    {
+     "shop": "LampenTotaal",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "VerlichtingNL",
+     "url": "",
+     "price": ""
+    },
+    {
+     "shop": "bol.com",
+     "url": "",
+     "price": ""
+    }
+   ]
+  }
+ }
+}
